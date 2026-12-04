@@ -3,7 +3,6 @@ layout: cv
 title: CV
 ---
 
-{%- assign cv = site.cv.en -%}
 {%- assign social = site.minima.social_links -%}
 
 <section class="sheet padding-10mm">
@@ -13,7 +12,6 @@ title: CV
     </div>
 
     <ul class="contact-list">
-      {%- if site.url -%}<li><a rel="me" href="{{ site.url | escape }}" title="{{ site.url | escape }}"><svg class="svg-icon grey"><use xlink:href="{{ '/assets/minima-social-icons.svg#homepage' | relative_url }}"></use></svg>{{ site.url | escape }}</a></li>{%- endif -%}
       {%- if site.email -%}<li><a rel="me" href="mailto:{{ site.email | cgi_escape | escape }}" title="{{ site.email | escape }}"><svg class="svg-icon grey"><use xlink:href="{{ '/assets/minima-social-icons.svg#gmail' | relative_url }}"></use></svg>{{ site.email | escape }}</a></li>{%- endif -%}
 
       <li>&nbsp;<br /></li>
@@ -34,12 +32,8 @@ title: CV
     <div class="section">
       <h1>Summary</h1>
       <div class="entry">
-        A results oriented {{ cv.job }} in competitive IT industry.
-        A proven track record of leading and managing multi-team projects with 20+ million unique users per month.  
-      </div>
-      <div class="entry">
-        I specialize in people, process and project management, delivering new products from specification to roll-out
-        and maintenance of existing digital systems. Spend 50-70% of work time doing Python coding.
+        I manage IT teams, set up processes, and adapt technical systems to business needs.
+        Experience in delivering and managing large cross-team projects, high-load (20k+ RPS) and big data projects (7+ TB).
       </div>
     </div>
 
@@ -50,32 +44,37 @@ title: CV
 
         <div class="entry">
           <div class="info">
+            <div class="name">Emerging Travel Group · Hotel Search and Booking</div>
+            <div class="location">Moscow</div>
+          </div>
+
+          <div class="positions">
+            <div class="position">
+              <div class="info">
+                <div class="title">Team Lead (AI · Management · Architecture · Go)</div>
+                <div class="time">Jul 2023 - Present</div>
+              </div>
+              <div class="description">
+                Implementing AI in SDLC, building Travel products for B2C/ B2B/ CTM, leading a team of 8 people (<a href="https://zenhotels.com/">zenhotels.com</a>, <a href="https://ratehawk.com/">ratehawk.com</a>, <a href="https://roundtrip.travel/">roundtrip.travel</a>).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="info">
             <div class="name">Cian · Real-estate Classified</div>
             <div class="location">Moscow</div>
           </div>
 
           <div class="positions">
             <div class="position">
-              <!-- div class="info">
-                <div class="title">Team Leader (Management · Architecture · Python)</div>
-                <div class="time">Jan 2020 - Present</div>
-              </div -->
               <div class="info">
-                <div class="title">Team Leader (Management · Architecture · Python)</div>
+                <div class="title">Team Lead (Management · Architecture · Python)</div>
                 <div class="time">Jan 2020 - Apr 2023 · 3 yrs 3 mos</div>
               </div>
               <div class="description">
                 Lead a team of 10 people to manage, operate and support low latency b2b products.
-              </div>
-            </div>
-
-            <div class="position">
-              <div class="info">
-                <div class="title">Member of the team of authors at Yandex Praktikum (Learn & Share Ideas)</div>
-                <div class="time">Jan 2021 - Jul 2021 · 6 mos</div>
-              </div>
-              <div class="description">
-                Enhanced <a href="https://praktikum.yandex.ru/middle-python/">Middle Python</a> education course by writing modules about Kafka, Vertica, Jaeger and ELK.
               </div>
             </div>
 
@@ -121,35 +120,17 @@ title: CV
 
         <div class="entry">
           <div class="info">
-            <div class="name">Everypixel · Stock Image Search Engine</div>
+            <div class="name">Everypixel · Neural Image Search</div>
             <div class="location">Chelyabinsk</div>
           </div>
           <div class="positions">
             <div class="position">
               <div class="info">
-                <div class="title">Software Developer (C++ · Sphinx · Selenium · XSLT)</div>
-                <div class="time">May 2016 - Dec 2017 · 1 yr 8 mos</div>
+                <div class="title">Software Developer (C++ · Sphinx · Selenium · XSLT · MySQL)</div>
+                <div class="time">Jul 2015 - Dec 2017 · 2 yrs 6 mos</div>
               </div>
               <div class="description">
-                Implemented data sharding (>50TB), web crawling and search engine (<a href="https://www.everypixel.com">everypixel.com</a>).
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="entry">
-          <div class="info">
-            <div class="name">PressFoto · Image Agency</div>
-            <div class="location">Chelyabinsk</div>
-          </div>
-          <div class="positions">
-            <div class="position">
-              <div class="info">
-                <div class="title">Software Developer (C++ · MySQL)</div>
-                <div class="time">Jul 2015 - May 2016 · 11 mos</div>
-              </div>
-              <div class="description">
-                Built a stock image agency (<a href="https://www.pressfoto.com">pressfoto.com</a>).
+                Implemented data sharding (>50TB), web crawling and neural image search (<a href="https://www.everypixel.com">everypixel.com</a>).
               </div>
             </div>
           </div>
@@ -164,26 +145,33 @@ title: CV
       <div class="entries">
         <div class="entry">
           <div class="info">
+            <div class="name">Courses</div>
+          </div>
+          <div class="positions">
+            <div class="position">
+              <div class="info">
+                <div class="title">Systems Analysis</div>
+                <div class="time">Jan 2024</div>
+              </div>
+              <div class="description">
+                Designing systems based on strategic business analysis, using various architectural styles (microkernel, pipeline, event-driven), refactoring complex systems (<a href="/assets/analiz-sistem-diploma-en.png">certificate</a>).
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="entry">
+          <div class="info">
             <div class="name">South Ural State University</div>
           </div>
           <div class="positions">
             <div class="position">
               <div class="info">
                 <div class="title">M.A. in Computer Science</div>
-                <div class="time">Sep 2014 - Jul 2016 · 2 yrs</div>
+                <div class="time">Sep 2011 - Jul 2016 · 6 yrs</div>
               </div>
               <div class="description">
                 Learned game theory, decision theory, mathematical optimization & statistics.
-              </div>
-            </div>
-
-            <div class="position">
-              <div class="info">
-                <div class="title">B.S. in Computer Science</div>
-                <div class="time">Sep 2011 - Jul 2014 · 4 yrs</div>
-              </div>
-              <div class="description">
-                Learned algorithms, data structures, operating systems, network protocols.
               </div>
             </div>
           </div>
@@ -196,28 +184,28 @@ title: CV
 
       <div class="skills">
         <div class="group">
-          <div class="level">Communication</div>
-          <div class="description">Organized <a href="https://slava.bz/team/building/2018/12/20/cian-internal-hackathon.html">the first hackathon</a> for 35+ team members at Cian by using my communication skills and aptitude to integrate people.</div>
-        </div>
-
-        <div class="group">
           <div class="level">Project&nbsp;management</div>
           <div class="description">Delivered 10+ cross team projects within the agreed budget, time and quality by coordinating with all key stakeholders.</div>
         </div>
 
         <div class="group">
+          <div class="level">People development</div>
+          <div class="description">Successful cases of horizontal (QA → junior developer, middle → senior, senior → staff) and vertical (developer → team lead) growth.</div>
+        </div>
+
+        <div class="group">
           <div class="level">Advanced</div>
-          <div class="description">Project/Operations Management · Python · PostgreSQL · RabbitMQ</div>
+          <div class="description">Planning · Organization · Control</div>
         </div>
 
         <div class="group">
           <div class="level">Intermediate</div>
-          <div class="description">Nginx · ElasticSearch · Cassandra · Redis · Kafka · SQL Server · TypeScript</div>
+          <div class="description">Go · Python · PostgreSQL · ElasticSearch · Cassandra · Redis · Kafka</div>
         </div>
 
         <div class="group">
           <div class="level">Languages</div>
-          <div class="description">English (intermediate) · Russian (native)</div>
+          <div class="description">English (upper intermediate) · Russian (native)</div>
         </div>
       </div>
     </div>

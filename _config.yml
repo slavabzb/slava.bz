@@ -36,25 +36,14 @@ header_pages:
 - cv.html
 - ru.md
 
-cv:
-  en:
-    city: Russia
-    job: Web Developer with the leadership experience
-  ru:
-    city: Москва
-    job: Веб разработчик с управленческим опытом
-
 minima:
   social_links:
     username: slavabzb
-    twitter: slavabzb
     github: slavabzb
     stackoverflow: "8664596"
     # dribbble: jekyll
-    facebook: slavabzb
-    vk: slavabzb
     # flickr: jekyll
-    instagram: slavabzb
+    # instagram: slavabzb
     linkedin: slavabzb
     # pinterest: jekyll
     telegram: slavabzb
