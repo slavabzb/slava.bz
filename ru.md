@@ -4,7 +4,7 @@ title: Привет
 permalink: /ru-ru/
 ---
 
-![](/assets/img/about/ava.jpeg)
+![]({{ '/assets/img/about/ava.jpeg' | relative_url }})
 
 Я Слава Безбородов, руководитель команды «Профессиональные инструменты» в [Циане](https://cian.ru/) и член ПК [Moscow Python Conf](https://conf.python.ru/). Загляни в мой [блог](https://blog.slava.bz) на мою [вики](https://wiki.slava.bz), где я делюсь своими заметками.
 
