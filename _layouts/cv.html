@@ -14,7 +14,7 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/paper-css/0.3.0/paper.css">
 
     <!-- Load cv.css for custom styles -->
-    <link rel="stylesheet" href="/assets/css/cv.css">
+    <link rel="stylesheet" href="{{ '/assets/css/cv.css' | relative_url }}">
 
     {%- if jekyll.environment == 'production' and site.google_analytics -%}
       {%- include google-analytics.html -%}
