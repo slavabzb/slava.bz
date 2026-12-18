@@ -1,13 +1,18 @@
 @page {
   size: A4;
+  margin: 10mm;
+}
+
+.sheet.padding-10mm {
+  padding: 8mm;
 }
 
 
 body {
   font-family: sans-serif;
-  font-size: 14px;
-  line-height: 20px;
-  letter-spacing: .2px;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -31,6 +36,7 @@ a:active {
 
 .headline {
   text-align: center;
+  margin-bottom: 0.4em;
 
   * {
     margin: 0;
@@ -40,6 +46,7 @@ a:active {
   h1 {
     font-size: large;
     font-weight: bold;
+    margin-bottom: 0.2em;
   }
 
   .summary {
@@ -65,8 +72,8 @@ a:active {
 
 .contact-list {
   text-align: center;
-  font-size: x-small;
-  margin: 0 auto;
+  font-size: 11px;
+  margin: 0.2em auto;
   padding: 0;
 
   li {
@@ -89,10 +96,13 @@ a:active {
 }
 
 .section {
+  margin-bottom: 0.6em;
+
   h1 {
     font-size: large;
     position: relative;
     overflow: hidden;
+    margin-bottom: 0.4em;
 
     &::after {
       content: '';
@@ -106,7 +116,7 @@ a:active {
   }
 
   .entry {
-    margin-top: 1em;
+    margin-top: 0.6em;
 
     .info {
       display: flex;
@@ -122,7 +132,7 @@ a:active {
   .positions {
 
     .position {
-      margin-top: .5em;
+      margin-top: .2em;
 
       .info {
         display: flex;
